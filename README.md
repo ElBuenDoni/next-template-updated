@@ -2,19 +2,19 @@
 
 A minimal Next.js starter with strict TypeScript, Tailwind CSS, [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) and [Oxfmt](https://oxc.rs/docs/guide/usage/formatter.html), ready to be used as a GitHub template.
 
-_Dependency ranges as of 2026-12-04._
+_Dependency ranges as of 2026-12-14._
 
 ## What's included
 
 | Tool                                          | Version   |
 | --------------------------------------------- | --------- |
-| Next.js (App Router, Turbopack)               | ^16.5.0   |
+| Next.js (App Router, Turbopack)               | ^16.5.1   |
 | React / React DOM                             | ^19.3.1   |
 | TypeScript (strict mode)                      | ^7.0.2    |
 | Tailwind CSS (via `@tailwindcss/turbopack`)   | ^4.3.5    |
-| Oxlint                                        | ^1.96.0   |
+| Oxlint                                        | ^1.97.0   |
 | Oxlint type-aware backend (`oxlint-tsgolint`) | ^7.0.2009 |
-| Oxfmt                                         | ^0.81.0   |
+| Oxfmt                                         | ^0.82.0   |
 | pnpm                                          | 12.21.0   |
 
 It also ships with a neutral home page and root layout (header, main, footer) that you can replace.
